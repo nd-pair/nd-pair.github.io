@@ -89,6 +89,42 @@ def _lab_card(lab, heading="h3"):
             heading, title, heading, esc(lab.get("blurb") or "")))
 
 
+def project_cards(heading="h2"):
+    """Work from across the initiative that lives on its own site.
+
+    The cards are h2: the projects page has no section heading above them, so
+    an h3 would skip a level under the page title.
+
+    Deliberately not _lab_card: these carry more than one link, and the kit's
+    .card-link lays a transparent overlay across the whole card to make it
+    clickable, which would swallow the secondary ones. The title is a plain
+    link and the rest go in .card-meta, the same shape the faculty cards use.
+    """
+    out = []
+    for p in (load("projects.json") or []):
+        meta = []
+        if p.get("credit"):
+            meta.append(esc(p["credit"]))
+        meta += ['<a href="%s">%s</a>' % (esc(l["url"]), esc(l["name"]))
+                 for l in (p.get("links") or [])]
+        out.append(
+            '<li class="card-container">\n'
+            '  <div class="card card--border">\n'
+            '    <div class="card-body">\n'
+            '      %s'
+            '      <%s class="card-title"><a href="%s">%s</a></%s>\n'
+            '      <p class="card-summary">%s</p>\n'
+            '      %s\n'
+            '    </div>\n'
+            '  </div>\n'
+            '</li>' % (
+                ('<p class="card-label">%s</p>\n      ' % esc(p["label"])) if p.get("label") else "",
+                heading, esc(p.get("url") or ""), esc(p.get("name")), heading,
+                esc(p.get("blurb") or ""),
+                ('<p class="card-meta">%s</p>' % " &middot; ".join(meta)) if meta else ""))
+    return "\n".join(out)
+
+
 def labs_all():
     return "\n".join(_lab_card(l) for l in (load("labs.json") or []))
 
@@ -344,6 +380,7 @@ def gallery_items():
 
 
 TOKENS = {
+    "PROJECTS": project_cards,
     "LABS_ALL": labs_all,
     "LABS_PREVIEW": labs_preview,
     "TESTBEDS": testbed_cards,

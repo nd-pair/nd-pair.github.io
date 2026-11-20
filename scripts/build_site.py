@@ -22,6 +22,7 @@ BASE = "https://nd-pair.github.io/web/"
 NAV = [
     ("index.html", "Home"),
     ("laboratories.html", "Laboratories"),
+    ("projects.html", "Projects"),
     ("people.html", "People"),
     ("publications.html", "Publications"),
     ("internal.html", "Internal"),
