@@ -20,6 +20,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The chrome lives in nd-pair/pair-theme at the version in theme.lock.
+      # Without this the build has no partials and exits before writing a page.
+      - name: Fetch the shared theme
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/fetch_theme.sh
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -31,7 +38,7 @@ jobs:
 
       # No crawl: a pull request is checked against the data already committed,
       # so the result depends on the change under review and nothing else.
-      - name: Build the pages from partials/ and pages/
+      - name: Build the pages from the theme and pages/
         run: python3 scripts/build_site.py
 
       - name: Assemble static site

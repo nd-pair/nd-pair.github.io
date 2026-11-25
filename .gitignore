@@ -5,3 +5,4 @@ _site/
 .venv/
 venv/
 node_modules
+.theme/
