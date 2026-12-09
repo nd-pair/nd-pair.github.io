@@ -248,9 +248,17 @@ out unchanged.
 
 | Repo | Live | Notes |
 | --- | --- | --- |
-| `correll` | [nd-pair.github.io/correll](https://nd-pair.github.io/correll/) | Correll Laboratory. Publications and figures from OpenAlex. |
-| `web` | [nd-pair.github.io/web](https://nd-pair.github.io/web/) | PAIR. Carries a members' gate — a soft gate over public data, not a security boundary. |
-| `fcn` | [nd-pair.github.io/fcn](https://nd-pair.github.io/fcn/) | Faculty Collaboration Network. A single-page D3 application; branding applies, the page layout does not. |
+| `correll` | [correlllab.nd.edu](https://correlllab.nd.edu/) | Correll Laboratory. Publications and figures from OpenAlex. Own domain; untouched by the PAIR changes. |
+| `web` → rename to `nd-pair.github.io` | nd-pair.github.io/web/ → nd-pair.github.io/ → pair.nd.edu | PAIR. Carries the members' gate — a soft gate over public data, not a security boundary. |
+| `fcn` | nd-pair.github.io/fcn/ → pair.nd.edu/fcn/ | Faculty Collaboration Network. A D3 application inside PAIR's chrome (`scripts/build_page.py`); behind the same gate. |
+| `michiana-manufacturing` | nd-pair.github.io/michiana-manufacturing/ → pair.nd.edu/michiana-manufacturing/ | Correll Laboratory project, published under PAIR's chrome (`scripts/build.py` uses `Site.frame()`). Public, no gate. |
+
+**One site, three repositories.** From pair-theme v1.1.0 every PAIR page — including the
+network and the Michiana map — is framed by the same partials: the header in the kit's **With
+Logo** layout with the PAIR logo (`assets/pair-logo.svg` in the theme), PAIR's navigation (the
+sub-sites link `../`, `home` in their `site.json`), the footer, and `gate.js`. The move to
+pair.nd.edu is written up in `PAIR-ND-EDU.md`; until it is approved, nothing advertises the
+new address.
 
 Images are WebP and sized; the crawl scripts emit WebP directly, so do not reintroduce PNG or JPEG.
 
