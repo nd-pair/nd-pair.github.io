@@ -25,8 +25,8 @@ domain set on `web` would cover `web` alone. Links between the three are relativ
    the new address.
 3. Merge `pair-org-site` in that repository, then `pair-chrome` in `fcn`. The sites deploy
    themselves.
-4. Merge `pair-chrome` in `michiana-manufacturing` **only when you are ready for the academic mark
-   and the PAIR logo to appear on a public page** (see below).
+4. Merge `pair-chrome` in `michiana-manufacturing`. Its approval comes with the pair.nd.edu
+   registration.
 
 ## 2. Approval: Notre Dame Creative
 
@@ -37,10 +37,8 @@ included. Five business days each.
 - **Hosting:** ask that GitHub Pages be accepted, as it was for correlllab.nd.edu. The approval
   for `correll` does not carry over.
 - **QA review** (webgroup@nd.edu), with the content final. Raise these:
-  - the **PAIR logo**: new logos need Public Affairs and Communications approval, and only
-    institutes, centres and time-framed campaigns may have one. The header uses the kit's own
-    With Logo layout (logo left, academic mark right, same plane, not locked up), and the
-    mark's gold is the theme's `--brand-gold`, not the artwork's `#c99700`.
+  - the **PAIR logo** is approved (December 2026). The header uses the kit's own With Logo
+    layout (logo left, academic mark right, same plane, not locked up).
   - the **testbed illustrations**, which are AI-generated (from the MRB storyboard), and the MRB
     rendering. Whether generated imagery is acceptable is still an open question.
 
