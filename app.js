@@ -4,59 +4,8 @@
 (function () {
   "use strict";
 
-  /* Members' gate. A soft gate over public data — it keeps the preview out of
-     casual view, and is not a security boundary.
-
-     This is the theme's Dialog component opened with showModal(), not a hand-rolled
-     overlay. A fixed-position div painted over the page leaves everything behind it
-     in the accessibility tree and in the tab order, so a screen reader walked the
-     whole site straight through the gate, and the panel's own heading made a second
-     <h1> on every page. A modal <dialog> makes the rest of the document inert, traps
-     focus and takes the backdrop for free, and the kit's dialog-heading is a <p>, so
-     the page keeps exactly one <h1>. */
-  var HASH = "7481995bf6b9ebdd5defda06e5d81290fe7dd29ae422ee1b8e0104c95296eb10";
-  function sha256(s) {
-    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)).then(function (b) {
-      return Array.prototype.map.call(new Uint8Array(b), function (x) {
-        return x.toString(16).padStart(2, "0");
-      }).join("");
-    });
-  }
-  if (sessionStorage.getItem("nd_pair_site") !== "1" && window.crypto && crypto.subtle) {
-    var gate = document.createElement("dialog");
-    gate.className = "dialog dialog--narrow gate";
-    gate.setAttribute("aria-labelledby", "gate-heading");
-    gate.innerHTML =
-      '<div class="dialog-header">' +
-      '<p class="dialog-heading h4" id="gate-heading">Physical AI and Robotics Initiative</p>' +
-      '</div>' +
-      '<div class="dialog-content">' +
-      '<p>Members\u2019 preview \u2014 please enter the access phrase.</p>' +
-      '<form id="gate-form">' +
-      '<label for="gate-pw">Access phrase</label>' +
-      '<input id="gate-pw" class="search-input" type="password" autocomplete="current-password">' +
-      '<p class="btn-list"><button class="btn btn--cta" type="submit">Enter</button></p>' +
-      '<p class="gate-error" id="gate-error" role="alert"></p>' +
-      '</form></div>';
-    document.body.appendChild(gate);
-    gate.showModal();
-    // There is no close button and Escape must not dismiss it: the whole point is
-    // that the gate is answered rather than waved away.
-    gate.addEventListener("cancel", function (e) { e.preventDefault(); });
-    document.getElementById("gate-pw").focus();
-    document.getElementById("gate-form").addEventListener("submit", function (e) {
-      e.preventDefault();
-      sha256(document.getElementById("gate-pw").value).then(function (h) {
-        if (h === HASH) {
-          sessionStorage.setItem("nd_pair_site", "1");
-          gate.close();
-          gate.remove();
-        } else {
-          document.getElementById("gate-error").textContent = "That phrase is not right.";
-        }
-      });
-    });
-  }
+  /* The members' gate is gate.js, shipped by pair-theme and loaded ahead of this
+     file, so fcn and this site ask for the phrase once between them. */
 
   /* Global-menu search: scope the query to this site before handing it to Google.
      Without JavaScript the form still submits as an ordinary web search. */
@@ -65,7 +14,9 @@
     search.addEventListener("submit", function () {
       var input = search.querySelector('input[name="q"]');
       if (input && input.value.indexOf("site:") === -1) {
-        input.value = "site:nd-pair.github.io/web " + input.value.trim();
+        // The host the visitor is on: nd-pair.github.io now, pair.nd.edu once
+        // that is approved. No change needed at the cut-over.
+        input.value = "site:" + location.hostname + " " + input.value.trim();
       }
     });
   }

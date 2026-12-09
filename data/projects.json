@@ -6,18 +6,31 @@
     "blurb": "Vision-language-action policies are normally scored on whether they finish the task. SafeVLA-Bench re-scores existing LIBERO and RoboCasa rollouts against task-aware safety specifications, so a policy that succeeds by colliding, crushing or dropping is visible as such rather than counted as a win.",
     "credit": "AICPS Lab, with the University of Pennsylvania",
     "links": [
-      { "name": "Leaderboard", "url": "https://safevla.org/leaderboard.html" },
-      { "name": "Paper", "url": "https://arxiv.org/abs/2606.00773" }
+      {
+        "name": "Leaderboard",
+        "url": "https://safevla.org/leaderboard.html"
+      },
+      {
+        "name": "Paper",
+        "url": "https://arxiv.org/abs/2606.00773"
+      }
     ]
   },
   {
     "name": "Michiana Manufacturing",
-    "url": "https://nd-pair.github.io/michiana-manufacturing/",
+    "url": "michiana-manufacturing/",
     "label": "Regional data",
     "blurb": "The manufacturing and technology companies of the South Bend–Elkhart region on one map, by sector, product and headcount, with federal contracting and FDA registration as filters and the full roster downloadable as CSV.",
     "credit": "Correll Laboratory",
     "links": [
-      { "name": "About the data", "url": "https://nd-pair.github.io/michiana-manufacturing/about.html" }
+      {
+        "name": "About the data",
+        "url": "michiana-manufacturing/about.html"
+      },
+      {
+        "name": "Sector briefs",
+        "url": "michiana-manufacturing/brief.html"
+      }
     ]
   }
 ]

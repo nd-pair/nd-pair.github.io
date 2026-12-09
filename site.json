@@ -2,8 +2,8 @@
   "name": "Physical AI and Robotics Initiative",
   "tagline": "College of Engineering, University of Notre Dame",
   "email": "ncorrell@nd.edu",
-  "base": "https://nd-pair.github.io/web/",
-  "og_image": "assets/img/hero-southbend.webp",
+  "base": "https://nd-pair.github.io/",
+  "og_image": "assets/img/hero-mrb.webp",
   "breadcrumbs": [
     {
       "name": "College of Engineering",
@@ -39,5 +39,12 @@
       "internal.html",
       "Internal"
     ]
-  ]
+  ],
+  "logo": {
+    "sprite": "assets/pair-logo.svg",
+    "id": "logo-pair",
+    "width": 290,
+    "height": 66
+  },
+  "gate": true
 }

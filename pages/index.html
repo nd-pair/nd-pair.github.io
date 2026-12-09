@@ -5,30 +5,30 @@
 }
 ---
   <main id="content" class="site-content">
-    <!-- fadeDirection "to-top", not "to-bottom-right". The title and lede sit at the
-         bottom-left of the image, which is where a to-top gradient is densest; with
-         the original to-bottom-right the lede measured 2.02:1 against the 4.5:1
-         minimum. Measured clean at every width with to-top. This stays the Screen
-         variant, so the hero is still full-bleed behind the header — but that makes
-         the result dependent on this particular image: re-measure if it is replaced. -->
-    <div class="page-header page-header--screen bg--dark">
-      <figure class="page-image bg--gradient bg--brand-blue bg--to-top">
-        <img src="assets/img/hero-southbend-800.webp"
-             srcset="assets/img/hero-southbend-800.webp 800w, assets/img/hero-southbend.webp 1408w"
-             sizes="100vw" width="1408" height="768"
-             alt="An illustration of a humanoid robot sorting discarded electronics into e-waste recycling bins on a South Bend street, with the Golden Dome behind it and people working at solar panels, machinery and shopfronts around the square."
+    <!-- Container, not Screen -- the layout correll was approved with. The Screen
+         variant put this page's white navigation over the photograph; Container keeps
+         the header on its own background, so the gradient only has to carry the title.
+         backgroundColor "black" + fadeDirection "to-top": the title sits at the bottom
+         of the image, where that gradient is densest. The lede moved below the hero
+         rather than ask a photograph to hold 4.5:1 body text. -->
+    <div class="page-header page-header--container bg--black">
+      <figure class="page-image bg--gradient bg--black bg--to-top">
+        <img src="assets/img/hero-mrb-800.webp"
+             srcset="assets/img/hero-mrb-800.webp 800w, assets/img/hero-mrb.webp 1600w"
+             sizes="100vw" width="1600" height="900"
+             alt="Architectural rendering of the MRB on Notre Dame's campus: a two-storey tan stone building with two tall glass stair towers, set behind a curving drive, a lawn and mature trees, with a few people walking to the entrance."
              fetchpriority="high" decoding="async">
       </figure>
       <div class="page-title-wrapper">
-        <h1 class="page-title page-title--sm">Robots to increase human flourishing</h1>
-        <p class="page-lede">A collaborative community of faculty, students and laboratories at the
-          University of Notre Dame, working across shared testbeds to build physical AI and robots
-          that move, assist and cooperate.</p>
+        <h1 class="page-title page-title--md">Robots to increase human flourishing</h1>
       </div>
     </div>
 
     <div class="page-primary">
       <div class="section">
+        <p class="lede">A collaborative community of faculty, students and laboratories at the
+          University of Notre Dame, working across shared testbeds to build physical AI and robots
+          that move, assist and cooperate.</p>
         <h2>Where we build together</h2>
         <p>Our laboratories converge on shared collaborative testbeds &mdash; platforms that bring
           physical AI to real machines, from the factory floor to the water's edge.</p>

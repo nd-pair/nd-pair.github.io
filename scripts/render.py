@@ -134,17 +134,37 @@ def labs_preview(count=6):
 
 
 def testbed_cards():
+    """The six testbeds of the MRB storyboard, as the kit's figure card.
+
+    The pictures are the storyboard's illustrations with their printed label
+    band cropped off, so the name and the faculty are real text here rather
+    than pixels. 1240x600 and a 620w half-size; width and height are stated so
+    the grid does not shift while they load.
+    """
     out = []
     for t in (load("testbeds.json") or []):
+        img = ""
+        if t.get("image"):
+            base = "assets/testbeds/%s" % t["image"]
+            img = ('    <figure class="card-image"><img src="%s-620.webp" '
+                   'srcset="%s-620.webp 620w, %s.webp 1240w" '
+                   'sizes="(min-width: 64em) 33vw, (min-width: 48em) 50vw, 100vw" '
+                   'alt="%s" width="1240" height="600" loading="lazy" decoding="async"></figure>\n'
+                   % (base, base, base, esc(t.get("alt") or "")))
+        faculty = t.get("faculty") or []
         out.append(
             '<li class="card-container">\n'
-            '  <div class="card card--border">\n'
+            '  <div class="card %s">\n'
+            '%s'
             '    <div class="card-body">\n'
             '      <h3 class="card-title">%s</h3>\n'
             '      <p class="card-summary">%s</p>\n'
+            '%s'
             '    </div>\n'
             '  </div>\n'
-            '</li>' % (esc(t.get("name")), esc(t.get("blurb") or "")))
+            '</li>' % ("card--figure" if img else "card--border", img,
+                       esc(t.get("name")), esc(t.get("blurb") or ""),
+                       ('      <p class="card-meta">%s</p>\n' % esc(", ".join(faculty))) if faculty else ""))
     return "\n".join(out)
 
 
