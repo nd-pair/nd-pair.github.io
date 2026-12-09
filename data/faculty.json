@@ -1,7 +1,7 @@
 [
   {
     "slug": "edgar-bolivar-nieto",
-    "name": "Edgar Bolívar-Nieto",
+    "name": "Edgar Bol\u00edvar-Nieto",
     "openalex_id": "A5076214359",
     "openalex_ids": [
       "A5076214359"
@@ -107,6 +107,18 @@
     "affiliated": false,
     "lab": "MiNiRo-Lab",
     "lab_url": "https://minirolab.nd.edu"
+  },
+  {
+    "slug": "david-paulius",
+    "name": "David Paulius",
+    "openalex_id": "A5040257276",
+    "openalex_ids": [
+      "A5040257276"
+    ],
+    "photo": "david-paulius.webp",
+    "affiliated": false,
+    "lab": null,
+    "lab_url": null
   },
   {
     "slug": "james-schmiedeler",
