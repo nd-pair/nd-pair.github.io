@@ -23,7 +23,15 @@ for f in FAC:
             IDS[aid] = f["name"]
 
 
+# OpenAlex has required an API key since 13 February 2026; without one, paging
+# past the first page of results answers 401. The key is the OPENALEX_API_KEY
+# Actions secret.
+API_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
+
+
 def http_get(url):
+    if API_KEY:
+        url += ("&" if "?" in url else "?") + "api_key=" + urllib.parse.quote(API_KEY)
     req = urllib.request.Request(url, headers={"User-Agent": f"nd-pair-web ({MAILTO})"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)

@@ -42,14 +42,23 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
+      # A data source being down must not stop the site from deploying: both
+      # scripts write their JSON only at the end, so a failure leaves the last
+      # good data in place and the pages are built from that. The failure still
+      # shows on the run as a warning. (OpenAlex answering 401 for want of a key
+      # kept this site from deploying from October to December 2026.)
       - name: Refresh roster from robotics.nd.edu (faculty + students + photos)
+        continue-on-error: true
         env:
           OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO || 'nd-pair@nd.edu' }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/crawl_roster.py
 
       - name: Pull publications from OpenAlex
+        continue-on-error: true
         env:
           OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO || 'nd-pair@nd.edu' }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           PUBS_MIN_YEAR: "2016"
         run: python scripts/pull_publications.py
 

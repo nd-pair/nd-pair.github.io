@@ -34,7 +34,14 @@ SPLIT_AGGREGATE = {"nikolaus-correll"}
 UA = f"nd-pair-roster ({MAILTO})"
 
 
+# OpenAlex has required an API key since 13 February 2026 (the OPENALEX_API_KEY
+# Actions secret). Only OpenAlex calls carry it; robotics.nd.edu does not need it.
+API_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
+
+
 def http(url, as_json=False, binary=False):
+    if API_KEY and url.startswith(API):
+        url += ("&" if "?" in url else "?") + "api_key=" + urllib.parse.quote(API_KEY)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:
         data = r.read()
