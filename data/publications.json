@@ -1,13 +1,34 @@
 {
-  "generated": "2026-12-10 00:28 UTC",
+  "generated": "2026-12-15 01:37 UTC",
   "source": "OpenAlex (https://openalex.org)",
   "minYear": 2016,
-  "total": 1256,
+  "total": 1249,
   "years": [
     {
       "year": 2026,
-      "count": 84,
+      "count": 85,
       "items": [
+        {
+          "id": "https://openalex.org/W7251523835",
+          "title": "Second-Order Rigid-Body Dynamics Derivatives: A Recursive Method for the Vector-Tensor Product",
+          "year": 2026,
+          "date": "2026-12-10",
+          "venue": "arXiv",
+          "authors": [
+            {
+              "name": "Shubham Singh",
+              "id": "A5169001305"
+            },
+            {
+              "name": "John N. Nganga",
+              "id": "A5033623748"
+            },
+            {
+              "name": "Patrick M. Wensing",
+              "id": "A5029126529"
+            }
+          ]
+        },
         {
           "id": "https://openalex.org/W7165054088",
           "title": "Nested split-tube flexure: Design, modeling, and characterization of a compact torsional compliant mechanism",
@@ -271,7 +292,7 @@
               "id": "A5093932957"
             },
             {
-              "name": "Surya  C. Gnyawali",
+              "name": "Surya C. Gnyawali",
               "id": "A5056997613"
             },
             {
@@ -1507,8 +1528,8 @@
               "id": "A5090912879"
             },
             {
-              "name": "Michael James Ryan",
-              "id": "A5058109700"
+              "name": "Michael J. Ryan",
+              "id": "A5101807223"
             },
             {
               "name": "Meng Jiang",
@@ -2692,7 +2713,7 @@
     },
     {
       "year": 2025,
-      "count": 108,
+      "count": 107,
       "items": [
         {
           "id": "https://openalex.org/W4417539930",
@@ -4015,31 +4036,6 @@
           ]
         },
         {
-          "id": "https://openalex.org/W4416841427",
-          "title": "Interleaved LLM and Motion Planning for Generalized Multi-Object Collection in Large Scene Graphs",
-          "year": 2025,
-          "date": "2025-07-21",
-          "venue": "arXiv",
-          "authors": [
-            {
-              "name": "Ruochu Yang",
-              "id": "A5040769000"
-            },
-            {
-              "name": "Yu Zhou",
-              "id": "A5016175345"
-            },
-            {
-              "name": "Fumin Zhang",
-              "id": "A5068994727"
-            },
-            {
-              "name": "Mengxue Hou",
-              "id": "A5063884621"
-            }
-          ]
-        },
-        {
           "id": "https://openalex.org/W4409149660",
           "title": "Learning Attribute as Explicit Relation for Sequential Recommendation",
           "year": 2025,
@@ -4496,7 +4492,7 @@
           "title": "Collaborative operation robot for distribution room",
           "year": 2025,
           "date": "2025-06-01",
-          "venue": "Space habitation.",
+          "venue": "Space Habitation",
           "authors": [
             {
               "name": "Hongli Li",
@@ -5448,7 +5444,7 @@
           "title": "Analysis of English Public Signs Translation Strategy of Chengdu Scenic Spots from Cultural Communication",
           "year": 2025,
           "date": "2025-03-01",
-          "venue": "International journal of humanities and social science invention.",
+          "venue": "International Journal of Humanities and Social Science Invention",
           "authors": [
             {
               "name": "Meng Jiang",
@@ -5994,7 +5990,7 @@
     },
     {
       "year": 2024,
-      "count": 112,
+      "count": 111,
       "items": [
         {
           "id": "https://openalex.org/W4405934979",
@@ -7414,31 +7410,6 @@
             {
               "name": "Yiyu Shi",
               "id": "A5109072378"
-            }
-          ]
-        },
-        {
-          "id": "https://openalex.org/W4401396938",
-          "title": "Mechanical Machining Process Optimization",
-          "year": 2024,
-          "date": "2024-07-17",
-          "venue": "Springer eBooks",
-          "authors": [
-            {
-              "name": "Shujuan Li",
-              "id": "A5100631619"
-            },
-            {
-              "name": "Feilong Liu",
-              "id": "A5106407411"
-            },
-            {
-              "name": "Zongze Li",
-              "id": "A5100746243"
-            },
-            {
-              "name": "Robert G. Landers",
-              "id": "A5020875577"
             }
           ]
         },
@@ -9252,7 +9223,7 @@
     },
     {
       "year": 2023,
-      "count": 105,
+      "count": 106,
       "items": [
         {
           "id": "https://openalex.org/W4390481077",
@@ -9571,7 +9542,7 @@
           "title": "Lyapunov stability-based model predictive control of modular multilevel converters",
           "year": 2023,
           "date": "2023-10-16",
-          "venue": "IET conference proceedings.",
+          "venue": "IET Conference Proceedings",
           "authors": [
             {
               "name": "Z. Wan",
@@ -9588,6 +9559,31 @@
             {
               "name": "Hai Lin",
               "id": "A5045445273"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/W4387545624",
+          "title": "Mechanical Machining Process Optimization",
+          "year": 2023,
+          "date": "2023-10-12",
+          "venue": "Springer eBooks",
+          "authors": [
+            {
+              "name": "Shujuan Li",
+              "id": "A5100631619"
+            },
+            {
+              "name": "Feilong Liu",
+              "id": "A5101878560"
+            },
+            {
+              "name": "Zongze Li",
+              "id": "A5100746243"
+            },
+            {
+              "name": "Robert G. Landers",
+              "id": "A5020875577"
             }
           ]
         },
@@ -11259,7 +11255,7 @@
               "id": "A5001929259"
             },
             {
-              "name": "Samuel  Qing-Shan Jia",
+              "name": "Samuel Qing-Shan Jia",
               "id": "A5141159034"
             },
             {
@@ -11307,7 +11303,7 @@
               "id": "A5032304399"
             },
             {
-              "name": "Frederick  Leve",
+              "name": "Frederick Leve",
               "id": "A5141150413"
             },
             {
@@ -11347,7 +11343,7 @@
               "id": "A5026426772"
             },
             {
-              "name": "Richard  Murray",
+              "name": "Richard Murray",
               "id": "A5141164279"
             },
             {
@@ -12219,7 +12215,7 @@
           "authors": [
             {
               "name": "Honghui Wu",
-              "id": ""
+              "id": "A5104196045"
             },
             {
               "name": "Ahmet Taha Koru",
@@ -18847,7 +18843,7 @@
     },
     {
       "year": 2020,
-      "count": 135,
+      "count": 134,
       "items": [
         {
           "id": "https://openalex.org/W3119897449",
@@ -19754,7 +19750,7 @@
               "id": "A5055035329"
             },
             {
-              "name": "Prabhakar  Reddy Pagilla",
+              "name": "Prabhakar Reddy Pagilla",
               "id": "A5032194507"
             },
             {
@@ -20730,43 +20726,6 @@
             {
               "name": "Meng Jiang",
               "id": "A5074821819"
-            }
-          ]
-        },
-        {
-          "id": "https://openalex.org/W3035283595",
-          "title": "Calendar Graph Neural Networks for Modeling Time Structures in Spatiotemporal User Behaviors",
-          "year": 2020,
-          "date": "2020-06-11",
-          "venue": "arXiv",
-          "authors": [
-            {
-              "name": "Daheng Wang",
-              "id": "A5103145321"
-            },
-            {
-              "name": "Meng Jiang",
-              "id": "A5074821819"
-            },
-            {
-              "name": "Munira Syed",
-              "id": "A5109432568"
-            },
-            {
-              "name": "Oliver Conway",
-              "id": "A5026111393"
-            },
-            {
-              "name": "Vishal Juneja",
-              "id": "A5072288666"
-            },
-            {
-              "name": "Subramanian, Sriram",
-              "id": ""
-            },
-            {
-              "name": "Nitesh V. Chawla",
-              "id": "A5068157871"
             }
           ]
         },
@@ -22157,7 +22116,7 @@
           ]
         },
         {
-          "id": "https://openalex.org/W4285716600",
+          "id": "https://openalex.org/W2206610026",
           "title": "Realizations in Linear Systems Theory",
           "year": 2020,
           "date": "2020-01-08",
@@ -25930,7 +25889,7 @@
     },
     {
       "year": 2018,
-      "count": 122,
+      "count": 121,
       "items": [
         {
           "id": "https://openalex.org/W2906700374",
@@ -28419,39 +28378,6 @@
           ]
         },
         {
-          "id": "https://openalex.org/W2796304854",
-          "title": "PBGen: Partial Binarization of Deconvolution-Based Generators for Edge Intelligence",
-          "year": 2018,
-          "date": "2018-02-26",
-          "venue": "arXiv",
-          "authors": [
-            {
-              "name": "Jinglan Liu",
-              "id": "A5103062895"
-            },
-            {
-              "name": "Jiaxin Zhang",
-              "id": "A5100414871"
-            },
-            {
-              "name": "Yukun Ding",
-              "id": "A5101752115"
-            },
-            {
-              "name": "Xiaowei Xu",
-              "id": "A5071529609"
-            },
-            {
-              "name": "Meng Jiang",
-              "id": "A5074821819"
-            },
-            {
-              "name": "Yiyu Shi",
-              "id": "A5000141831"
-            }
-          ]
-        },
-        {
           "id": "https://openalex.org/W2790207082",
           "title": "Fiber-fed laser-heated process for printing transparent glass from single mode optical fiber",
           "year": 2018,
@@ -29214,7 +29140,7 @@
     },
     {
       "year": 2017,
-      "count": 120,
+      "count": 116,
       "items": [
         {
           "id": "https://openalex.org/W2778998603",
@@ -29250,27 +29176,6 @@
             {
               "name": "Huan Gui",
               "id": "A5165969301"
-            }
-          ]
-        },
-        {
-          "id": "https://openalex.org/W2504602853",
-          "title": "Process Monitoring and Control of Machining Operations",
-          "year": 2017,
-          "date": "2017-12-19",
-          "venue": "CRC Press eBooks",
-          "authors": [
-            {
-              "name": "Robert G. Landers",
-              "id": "A5020875577"
-            },
-            {
-              "name": "A. Galip Ulsoy",
-              "id": "A5067097078"
-            },
-            {
-              "name": "Richard J. Furness",
-              "id": "A5058986442"
             }
           ]
         },
@@ -29470,7 +29375,7 @@
               "id": "A5047458039"
             },
             {
-              "name": "Prabal Dutta",
+              "name": "Prabal K. Dutta",
               "id": "A5035987149"
             },
             {
@@ -29779,23 +29684,6 @@
           ]
         },
         {
-          "id": "https://openalex.org/W2756635781",
-          "title": "Resilient Learning-Based Control for Synchronization of Passive Multi-Agent Systems under Attack",
-          "year": 2017,
-          "date": "2017-09-28",
-          "venue": "arXiv",
-          "authors": [
-            {
-              "name": "Arash Rahnama",
-              "id": "A5053280713"
-            },
-            {
-              "name": "Panos J. Antsaklis",
-              "id": "A5077171773"
-            }
-          ]
-        },
-        {
           "id": "https://openalex.org/W2541920494",
           "title": "DPPred: An Effective Prediction Framework with Concise Discriminative Patterns",
           "year": 2017,
@@ -30033,31 +29921,6 @@
             {
               "name": "Jane Cleland\u2010Huang",
               "id": "A5037363688"
-            }
-          ]
-        },
-        {
-          "id": "https://openalex.org/W2749018315",
-          "title": "New Directions: Wireless Robotic Materials",
-          "year": 2017,
-          "date": "2017-08-15",
-          "venue": "arXiv",
-          "authors": [
-            {
-              "name": "Nikolaus Correll",
-              "id": "A5047458039"
-            },
-            {
-              "name": "Prabal Dutta",
-              "id": "A5035987149"
-            },
-            {
-              "name": "Richard Y. Han",
-              "id": "A5085205626"
-            },
-            {
-              "name": "Kristofer S. J. Pister",
-              "id": "A5085143303"
             }
           ]
         },
@@ -31278,27 +31141,6 @@
           ]
         },
         {
-          "id": "https://openalex.org/W2604855040",
-          "title": "Supervisor Synthesis of POMDP based on Automata Learning",
-          "year": 2017,
-          "date": "2017-03-24",
-          "venue": "arXiv",
-          "authors": [
-            {
-              "name": "Xiaobin Zhang",
-              "id": "A5100379593"
-            },
-            {
-              "name": "Bo Wu",
-              "id": "A5100672632"
-            },
-            {
-              "name": "Hai Lin",
-              "id": "A5045445273"
-            }
-          ]
-        },
-        {
           "id": "https://openalex.org/W2605241300",
           "title": "A Passivity-Based Design for Stability and Robustness in Event-Triggered Networked Control Systems with Communication Delays, Signal Quantizations and Packet Dropouts",
           "year": 2017,
@@ -31345,7 +31187,7 @@
           "title": "Design of Dynamic Legged Robots",
           "year": 2017,
           "date": "2017-03-20",
-          "venue": "Foundations and Trends in Robotics",
+          "venue": "now publishers, Inc. eBooks",
           "authors": [
             {
               "name": "Sangbae Kim",
@@ -32376,7 +32218,7 @@
     },
     {
       "year": 2016,
-      "count": 122,
+      "count": 121,
       "items": [
         {
           "id": "https://openalex.org/W2576906416",
@@ -34419,31 +34261,6 @@
             {
               "name": "Edward C. Kinzel",
               "id": "A5002415526"
-            }
-          ]
-        },
-        {
-          "id": "https://openalex.org/W2340275492",
-          "title": "Implicit operators for networked mechanical and thermal systems with integer-order components",
-          "year": 2016,
-          "date": "2016-04-02",
-          "venue": "arXiv",
-          "authors": [
-            {
-              "name": "Mihir Sen",
-              "id": "A5036886663"
-            },
-            {
-              "name": "John P. Hollkamp",
-              "id": "A5001323841"
-            },
-            {
-              "name": "Fabio Semperlotti",
-              "id": "A5007862129"
-            },
-            {
-              "name": "Bill Goodwine",
-              "id": "A5042951623"
             }
           ]
         },
