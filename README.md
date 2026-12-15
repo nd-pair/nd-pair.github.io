@@ -25,7 +25,7 @@ to AI coding assistants over MCP at `https://webtheme.nd.edu/mcp` — use it to 
 markup for a component before hand-writing it.
 
 `styles.css` holds only the handful of site-specific patterns the theme has no component for (the
-student and alumni rosters, the publication list, the members' gate); it builds them from theme
+student and alumni rosters, the publication list); it builds them from theme
 custom properties so light/dark mode and the brand palette stay intact. **Do not** re-style theme
 components: colours, type, spacing, buttons and cards must stay exactly as the design kit defines
 them.
@@ -51,8 +51,8 @@ python3 scripts/build_site.py
 ```
 
 CI runs the same command before publishing, so the deployed pages always match the sources.
-`app.js` adds three progressive enhancements: the members' gate, scoping the global-menu search to
-this site, and filtering the publication list as you type.
+`app.js` adds two progressive enhancements: scoping the global-menu search to this site, and
+filtering the publication list as you type.
 
 | Page | Source | Data |
 | --- | --- | --- |
@@ -62,13 +62,6 @@ this site, and filtering the publication list as you type.
 | Publications | `pages/publications.html` | `publications.json`, `faculty.json`, `students.json` |
 | Internal | `pages/internal.html` | — |
 | 404 | `pages/404.html` | — |
-
-## The members' gate
-
-`app.js` puts a password panel in front of the site until the access phrase is entered, and
-remembers it for the browser session. This is a **soft gate over public data**, not a security
-boundary: the hash is in the source and the content is in the HTML, so anyone determined — or any
-crawler — can read it. It keeps the preview out of casual view and nothing more.
 
 ## Data pipeline
 

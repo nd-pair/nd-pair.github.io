@@ -3,7 +3,7 @@
 One site at one address: the PAIR pages at the root, with the Faculty Collaboration Network
 and Michiana Manufacturing under it. All three keep their own repositories and pipelines and
 share one chrome (`nd-pair/pair-theme` v1.1.0): the same header with the PAIR logo, the same
-navigation and footer, and one members' gate.
+navigation and footer.
 
 | Page | Repository | Today | After the rename | After approval |
 | --- | --- | --- | --- | --- |
@@ -51,5 +51,5 @@ included. Five business days each.
 3. Set `base` in each `site.json`: `https://pair.nd.edu/`, `https://pair.nd.edu/fcn/`,
    `https://pair.nd.edu/michiana-manufacturing/`. That updates canonical URLs, Open Graph and
    the sitemap. The global-menu search follows the host by itself.
-4. Check: the three sites at their new addresses; the old github.io addresses redirect; one
-   answer to the gate covers PAIR and the network; PageSpeed on mobile and desktop.
+4. Check: the three sites at their new addresses; the old github.io addresses redirect;
+   PageSpeed on mobile and desktop.

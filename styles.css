@@ -3,7 +3,7 @@
  * The University of Notre Dame Web Theme (NDT4) supplies the design system:
  * colours, type, grid, header, footer, buttons, cards, stats. This file only adds
  * the few patterns the theme has no component for (the student and alumni rosters,
- * the publication list, the members-only gate) and always builds them from theme
+ * the publication list) and always builds them from theme
  * custom properties so light/dark mode and the brand palette stay intact.
  * Documentation: https://webtheme.nd.edu
  */
@@ -77,26 +77,3 @@
   display: none;
 }
 
-/* --- members-only gate --------------------------------------------------- */
-
-/* The gate is the theme's Dialog component (see app.js), so it needs almost no
-   styling of its own: showModal() supplies the backdrop, the inert background and
-   the focus trap, and the kit paints the panel. Only the two things the kit has no
-   opinion about are set here. */
-
-.gate .search-input {
-  width: 100%;
-}
-
-.gate label {
-  display: block;
-  margin-block-end: 0.5rem;
-}
-
-.gate-error:empty {
-  display: none;
-}
-
-.gate-error {
-  margin-block-start: 0.75rem;
-}

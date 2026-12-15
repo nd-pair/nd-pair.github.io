@@ -4,9 +4,6 @@
 (function () {
   "use strict";
 
-  /* The members' gate is gate.js, shipped by pair-theme and loaded ahead of this
-     file, so fcn and this site ask for the phrase once between them. */
-
   /* Global-menu search: scope the query to this site before handing it to Google.
      Without JavaScript the form still submits as an ordinary web search. */
   var search = document.getElementById("site-search");
