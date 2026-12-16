@@ -1,13 +1,42 @@
 {
-  "generated": "2026-12-15 01:52 UTC",
+  "generated": "2026-12-16 02:35 UTC",
   "source": "OpenAlex (https://openalex.org)",
   "minYear": 2016,
-  "total": 1249,
+  "total": 1250,
   "years": [
     {
       "year": 2026,
-      "count": 85,
+      "count": 86,
       "items": [
+        {
+          "id": "https://openalex.org/W7251728015",
+          "title": "Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting",
+          "year": 2026,
+          "date": "2026-12-11",
+          "venue": "arXiv",
+          "authors": [
+            {
+              "name": "Nicholas Adrian",
+              "id": "A5021359142"
+            },
+            {
+              "name": "Charles Khazoom",
+              "id": "A5006671049"
+            },
+            {
+              "name": "Shubham Singh",
+              "id": "A5169227488"
+            },
+            {
+              "name": "Steven Jens Jorgensen",
+              "id": "A5022756823"
+            },
+            {
+              "name": "Patrick M. Wensing",
+              "id": "A5029126529"
+            }
+          ]
+        },
         {
           "id": "https://openalex.org/W7251523835",
           "title": "Second-Order Rigid-Body Dynamics Derivatives: A Recursive Method for the Vector-Tensor Product",
@@ -4217,7 +4246,7 @@
           "title": "Traffic-Aware Pedestrian Intention Prediction",
           "year": 2025,
           "date": "2025-07-08",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Fahimeh Orvati Nia",
@@ -4234,7 +4263,7 @@
           "title": "Synthesis of Interacting Model-Based and Model-Free Controllers for Optimal Control",
           "year": 2025,
           "date": "2025-07-08",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Surabhi Athalye",
@@ -10636,7 +10665,7 @@
           "title": "Task Space Tracking of Soft Manipulators: Inner-Outer Loop Control Based on Cosserat-Rod Models",
           "year": 2023,
           "date": "2023-05-31",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Tongjia Zheng",
@@ -10657,7 +10686,7 @@
           "title": "Non-Linear Networked Systems Analysis and Synthesis using Dissipativity Theory",
           "year": 2023,
           "date": "2023-05-31",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Shirantha Welikala",
@@ -10678,7 +10707,7 @@
           "title": "Multi-robot-assisted human crowd control for emergency evacuation: A stabilization approach",
           "year": 2023,
           "date": "2023-05-31",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Zhenyuan Yuan",
@@ -10711,7 +10740,7 @@
           "title": "Integrated Task and Motion Planning for Process-aware Source Seeking",
           "year": 2023,
           "date": "2023-05-31",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Yingke Li",
@@ -10736,7 +10765,7 @@
           "title": "Global and Almost-Global Controllability of Underactuated Mechanical Systems by Using Time-Reversal Symmetry",
           "year": 2023,
           "date": "2023-05-31",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Tan Chen",
@@ -10753,7 +10782,7 @@
           "title": "An Interleaved Algorithm for Integration of Robotic Task and Motion Planning",
           "year": 2023,
           "date": "2023-05-31",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Mengxue Hou",
@@ -10782,7 +10811,7 @@
           "title": "Adaptive Backstepping Control for Vehicular Platoons with Mismatched Disturbances Using Vector String Lyapunov Functions",
           "year": 2023,
           "date": "2023-05-31",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Zihao Song",
@@ -14042,7 +14071,7 @@
           "title": "to Control Robot Hopping over Uneven Terrain",
           "year": 2022,
           "date": "2022-06-08",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Michael D. Lemmon",
@@ -14067,7 +14096,7 @@
           "title": "Spatial Transformation of a Layer-to-Layer Control Model for Selective Laser Melting",
           "year": 2022,
           "date": "2022-06-08",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Xin Wang",
@@ -14088,7 +14117,7 @@
           "title": "Robust Approximate Simulation for Hierarchical Control of Piecewise Affine Systems under Bounded Disturbances",
           "year": 2022,
           "date": "2022-06-08",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Zihao Song",
@@ -14117,7 +14146,7 @@
           "title": "Feedback Interconnected Mean-Field Density Estimation and Control",
           "year": 2022,
           "date": "2022-06-08",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Tongjia Zheng",
@@ -14138,7 +14167,7 @@
           "title": "Convex Optimization for Spring Design of Parallel Elastic Actuators",
           "year": 2022,
           "date": "2022-06-08",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Sicong Guo",
@@ -14159,7 +14188,7 @@
           "title": "Backstepping Mean-Field Density Control for Large-Scale Heterogeneous Nonlinear Stochastic Systems",
           "year": 2022,
           "date": "2022-06-08",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Tongjia Zheng",
@@ -17388,7 +17417,7 @@
           "title": "Model-Based Event-Triggered Control over Lossy Networks",
           "year": 2021,
           "date": "2021-05-25",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Eloy Garc\u00eda",
@@ -17446,7 +17475,7 @@
           "title": "Field Estimation using Robotic Swarms through Bayesian Regression and Mean-Field Feedback",
           "year": 2021,
           "date": "2021-05-25",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Tongjia Zheng",
@@ -17463,7 +17492,7 @@
           "title": "Distributed Density Filtering for Large-Scale Systems Using Mean-Filed Models",
           "year": 2021,
           "date": "2021-05-25",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Tongjia Zheng",
@@ -17480,7 +17509,7 @@
           "title": "Correction of Incremental Sheet Forming Using a Data-Driven Iterative Learning Controller",
           "year": 2021,
           "date": "2021-05-25",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Joseph D. Fischer",
@@ -20475,7 +20504,7 @@
           "title": "Robust Approximate Simulation for Hierarchical Control of Linear Systems under Disturbances",
           "year": 2020,
           "date": "2020-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Vince Kurtz",
@@ -20496,7 +20525,7 @@
           "title": "Mixed Voltage Angle and Frequency Droop Control for Transient Stability of Interconnected Microgrids with Loss of PMU Measurements",
           "year": 2020,
           "date": "2020-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "S. Sivaranjani",
@@ -20571,7 +20600,7 @@
           "title": "Complex pattern generation for swarm robotic systems using spatial-temporal logic and density feedback control",
           "year": 2020,
           "date": "2020-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Tongjia Zheng",
@@ -20609,7 +20638,7 @@
           "title": "A Loop-Shaping Method for Frequency-Based Design of Layer-to-Layer Control for Laser Metal Deposition",
           "year": 2020,
           "date": "2020-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Michelle L. Gegel",
@@ -20630,7 +20659,7 @@
           "title": "A Layer-to-layer Control-Oriented Model for Selective Laser Melting",
           "year": 2020,
           "date": "2020-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Xin Wang",
@@ -23583,7 +23612,7 @@
           "title": "Toward Verifiable Real-Time Obstacle Motion Prediction for Dynamic Collision Avoidance",
           "year": 2019,
           "date": "2019-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Vince Kurtz",
@@ -23600,7 +23629,7 @@
           "title": "Sequential Synthesis of Distributed Controllers for Cascade Interconnected Systems",
           "year": 2019,
           "date": "2019-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Etika Agarwal",
@@ -23625,7 +23654,7 @@
           "title": "Robustness of A Plant-Inversion Based Switched Iterative Learning Control Scheme",
           "year": 2019,
           "date": "2019-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Li He",
@@ -23692,7 +23721,7 @@
           "title": "Closed Form Time Response of an Infinite Tree of Mechanical Components Described by an Irrational Transfer Function",
           "year": 2019,
           "date": "2019-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Adri\u00e1n-Josu\u00e9 Guel-Cortez",
@@ -25069,7 +25098,7 @@
           "title": "Research on Public Opinion Propagation Model in Social Network Based on Blockchain",
           "year": 2019,
           "date": "2019-01-01",
-          "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
+          "venue": "Computers, Materials & Continua",
           "authors": [
             {
               "name": "Gengxin Sun",
@@ -25737,7 +25766,7 @@
           "title": "Collaborative Filtering Recommendation Algorithm Based on Multi-Relationship Social Network",
           "year": 2019,
           "date": "2019-01-01",
-          "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
+          "venue": "Computers, Materials & Continua",
           "authors": [
             {
               "name": "Sheng Bin",
@@ -27364,7 +27393,7 @@
           "title": "Synthesis of Insertion Functions to Enforce Decentralized and Joint Opacity Properties of Discrete-event Systems",
           "year": 2018,
           "date": "2018-06-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Bo Wu",
@@ -27385,7 +27414,7 @@
           "title": "Solving Complex Tasks Hierarchically from Demonstrations",
           "year": 2018,
           "date": "2018-06-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Wei Zheng",
@@ -27406,7 +27435,7 @@
           "title": "Reactive Integrated Mission and Motion Planning for Mobile Robotic Manipulators",
           "year": 2018,
           "date": "2018-06-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Alireza Partovi",
@@ -27427,7 +27456,7 @@
           "title": "Parameter and Insertion Function Co-synthesis for Opacity Enhancement in Parametric Stochastic Discrete Event Systems",
           "year": 2018,
           "date": "2018-06-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Bo Wu",
@@ -27544,7 +27573,7 @@
           "title": "A Switched Iterative Learning Control Scheme for Two-Input Two-Output Systems",
           "year": 2018,
           "date": "2018-06-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "He Li",
@@ -27565,7 +27594,7 @@
           "title": "A Quadratic-Optimal Repetitive Process Controller for Laser Metal Deposition",
           "year": 2018,
           "date": "2018-06-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Michelle L. Gegel",
@@ -27586,7 +27615,7 @@
           "title": "A Mean Field Game Approach to Swarming Robots Control",
           "year": 2018,
           "date": "2018-06-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Zhiyu Liu",
@@ -30776,7 +30805,7 @@
           "title": "Toward efficient manufacturing systems: A trust based human robot collaboration",
           "year": 2017,
           "date": "2017-05-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Bo Wu",
@@ -30839,7 +30868,7 @@
           "title": "Li-ion Battery State of Health Estimation based on an improved Single Particle model",
           "year": 2017,
           "date": "2017-05-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Nima Lotfi",
@@ -30898,7 +30927,7 @@
           "title": "Design of switched controllers using an enhanced passivation method",
           "year": 2017,
           "date": "2017-05-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Vahideh Ghanbari",
@@ -30919,7 +30948,7 @@
           "title": "Communication-aware motion planning for multi-agent systems from signal temporal logic specifications",
           "year": 2017,
           "date": "2017-05-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Zhiyu Liu",
@@ -30944,7 +30973,7 @@
           "title": "A resilient design for cyber physical systems under attack",
           "year": 2017,
           "date": "2017-05-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Yang Yan",
@@ -33422,7 +33451,7 @@
           "title": "Using decentralized secondary controllers to improve transient stability of generators in lossy power networks",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Wang Zhao",
@@ -33439,7 +33468,7 @@
           "title": "Stabilizing nonlinear model predictive control scheme based on passivity and dissipativity",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Yang Yan",
@@ -33456,7 +33485,7 @@
           "title": "Performance optimization based on passivation of systems with applications to systems with input/output delay",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Meng Xia",
@@ -33481,7 +33510,7 @@
           "title": "Performance guaranteed human-robot collaboration through correct-by-design",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Xiaobin Zhang",
@@ -33502,7 +33531,7 @@
           "title": "Passivation and performance optimization using an extremum seeking co-simulation framework with application to Adaptive Cruise Control systems",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Arash Rahnama",
@@ -33527,7 +33556,7 @@
           "title": "Local passivity analysis of nonlinear systems: A sum-of-squares optimization approach",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Hasan Zakeri",
@@ -33577,7 +33606,7 @@
           "title": "Extrusion based additive manufacturing using Explicit Model Predictive Control",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Hesam Zomorodi",
@@ -33594,7 +33623,7 @@
           "title": "Dissipativity of hybrid systems: Feedback interconnections and networks",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Etika Agarwal",
@@ -33615,7 +33644,7 @@
           "title": "Counterexample-guided distributed permissive supervisor synthesis for probabilistic multi-agent systems through learning",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Bo Wu",
@@ -33632,7 +33661,7 @@
           "title": "Achieving fault-tolerance and safety of discrete-event systems through learning",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Jin Dai",
@@ -33653,7 +33682,7 @@
           "title": "A passivation method for the design of switched controllers",
           "year": 2016,
           "date": "2016-07-01",
-          "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+          "venue": "Proceedings of the American Control Conference",
           "authors": [
             {
               "name": "Vahideh Ghanbari",
