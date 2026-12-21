@@ -20,6 +20,11 @@
     "url": "https://irislab.nd.edu"
   },
   {
+    "src": "assets/img/roar-lab.png",
+    "lab": "ROAR Lab",
+    "url": "https://sites.nd.edu/roarlab/"
+  },
+  {
     "src": "assets/img/werolab.png",
     "lab": "WeRoLab",
     "url": "https://werolab.nd.edu"
